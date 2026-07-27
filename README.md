@@ -1,2 +1,2 @@
-\# Curso TMW Got \& GitHub 2025
+\# Curso TMW Git \& GitHub 2025
 
